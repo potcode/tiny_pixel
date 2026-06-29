@@ -1,6 +1,10 @@
 # Tiny Pixel
 
+**English** | [简体中文](README.zh-CN.md)
+
 A fast, local image compressor for macOS and Windows. Drop in PNG, JPEG, or WebP files and Tiny Pixel shrinks them on your machine, no upload, no account, no network. Your originals are kept by default.
+
+![Tiny Pixel](docs/screenshot.png)
 
 ## Features
 
