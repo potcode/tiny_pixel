@@ -1,0 +1,31 @@
+{
+  "name": "tiny-pixel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "check:compressors": "node scripts/check-compressors.mjs",
+    "fixtures:generate": "node scripts/generate-fixtures.mjs",
+    "sidecars:prepare": "node scripts/prepare-sidecars.mjs",
+    "size:report": "node scripts/size-report.mjs",
+    "compression:report": "node scripts/compression-report.mjs",
+    "verify": "npm run build && cd src-tauri && cargo check"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.11.1",
+    "@tauri-apps/plugin-dialog": "2.7.1",
+    "svelte": "5.56.4"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "7.1.2",
+    "@tauri-apps/cli": "2.11.3",
+    "esbuild": "^0.28.1",
+    "vite": "8.1.0"
+  }
+}

@@ -1,0 +1,54 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Tiny Pixel logo</title>
+  <desc id="desc">A premium image compression mark combining a pixel grid, image frame, and inward compression gesture.</desc>
+  <defs>
+    <linearGradient id="brandBase" x1="80" y1="48" x2="432" y2="464" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24312D"/>
+      <stop offset=".54" stop-color="#27241F"/>
+      <stop offset="1" stop-color="#161816"/>
+    </linearGradient>
+    <radialGradient id="baseGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(164 128) rotate(51.3402) scale(290 248)">
+      <stop stop-color="#3F6F62" stop-opacity=".72"/>
+      <stop offset=".44" stop-color="#2F7D68" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#161816" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plate" x1="104" y1="76" x2="408" y2="436" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#544A3A"/>
+      <stop offset="1" stop-color="#25221D"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="150" y1="128" x2="363" y2="391" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4DEC0"/>
+      <stop offset=".45" stop-color="#CDA66F"/>
+      <stop offset="1" stop-color="#8F6A3F"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="173" y1="170" x2="348" y2="354" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7DD0BC"/>
+      <stop offset="1" stop-color="#2F7D68"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="120" fill="url(#brandBase)"/>
+  <rect width="512" height="512" rx="120" fill="url(#baseGlow)"/>
+  <rect x="14" y="14" width="484" height="484" rx="108" stroke="#E5C28D" stroke-opacity=".18" stroke-width="12"/>
+  <g>
+    <rect x="96" y="80" width="320" height="352" rx="86" fill="url(#plate)"/>
+    <path d="M166 154C166 136.327 180.327 122 198 122H314C331.673 122 346 136.327 346 154V358C346 375.673 331.673 390 314 390H198C180.327 390 166 375.673 166 358V154Z" fill="#FAF6EC"/>
+    <path d="M190 177C190 159.327 204.327 145 222 145H290C307.673 145 322 159.327 322 177V335C322 352.673 307.673 367 290 367H222C204.327 367 190 352.673 190 335V177Z" fill="#38322A"/>
+
+    <path d="M214 191C214 179.954 222.954 171 234 171H278C289.046 171 298 179.954 298 191V215H214V191Z" fill="url(#gold)"/>
+    <path d="M214 235H298V277H214V235Z" fill="url(#mint)"/>
+    <path d="M214 297H298V321C298 332.046 289.046 341 278 341H234C222.954 341 214 332.046 214 321V297Z" fill="#CDA66F"/>
+
+    <path d="M145 224H104" stroke="url(#gold)" stroke-width="22" stroke-linecap="round"/>
+    <path d="M145 288H104" stroke="url(#gold)" stroke-width="22" stroke-linecap="round"/>
+    <path d="M367 224H408" stroke="url(#gold)" stroke-width="22" stroke-linecap="round"/>
+    <path d="M367 288H408" stroke="url(#gold)" stroke-width="22" stroke-linecap="round"/>
+    <path d="M153 224L190 224" stroke="#FAF6EC" stroke-width="10" stroke-linecap="round"/>
+    <path d="M153 288L190 288" stroke="#FAF6EC" stroke-width="10" stroke-linecap="round"/>
+    <path d="M359 224L322 224" stroke="#FAF6EC" stroke-width="10" stroke-linecap="round"/>
+    <path d="M359 288L322 288" stroke="#FAF6EC" stroke-width="10" stroke-linecap="round"/>
+
+    <path d="M221 320L246 292C251.315 286.047 260.628 286.079 265.902 292.067L291 320" stroke="#FAF6EC" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="277" cy="194" r="10" fill="#FAF6EC"/>
+  </g>
+</svg>
